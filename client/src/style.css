@@ -1,0 +1,126 @@
+/**
+ * 文件路径：client/src/style.css
+ *
+ * 作用：
+ * 1. 清除浏览器和 Vite 默认样式干扰
+ * 2. 统一项目全局字体、颜色和盒模型
+ * 3. 让 Vue 应用占满整个浏览器可用区域
+ * 4. 为后续聊天组件提供统一的基础样式
+ */
+
+/* ==============================
+   1. 全局基础变量
+================================ */
+:root {
+  /* 项目统一字体 */
+  font-family:
+    Inter,
+    "PingFang SC",
+    "Microsoft YaHei",
+    system-ui,
+    sans-serif;
+
+  /* 默认字体颜色 */
+  color: #1e293b;
+
+  /* 统一使用浅色主题 */
+  color-scheme: light;
+
+  /* 页面背景色 */
+  background-color: #f5f7fb;
+
+  /* 字体渲染优化 */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* 默认行高 */
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* ==============================
+   2. 统一盒模型
+================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ==============================
+   3. 清除页面默认边距
+================================ */
+html,
+body,
+#app {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* 页面至少占满整个浏览器视口 */
+html,
+body,
+#app {
+  min-height: 100vh;
+}
+
+/* ==============================
+   4. Body 全局布局
+================================ */
+body {
+  /* 不再使用 Vite 默认的 flex 居中布局 */
+  display: block;
+
+  /* 统一页面背景 */
+  background-color: #f5f7fb;
+
+  /* 防止横向滚动条 */
+  overflow-x: hidden;
+}
+
+/* ==============================
+   5. 链接默认样式
+================================ */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ==============================
+   6. 按钮基础样式
+================================ */
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* ==============================
+   7. 输入框基础样式
+================================ */
+input,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* 移除浏览器默认焦点轮廓的突兀表现，
+   后续组件会提供统一的 focus-visible 样式 */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #3478f6;
+  outline-offset: 2px;
+}
+
+/* ==============================
+   8. 图片基础样式
+================================ */
+img {
+  display: block;
+  max-width: 100%;
+}
