@@ -197,6 +197,9 @@ importers:
       '@langchain/openai':
         specifier: ^0.3.17
         version: 0.3.17(@langchain/core@0.3.80(openai@4.104.0(ws@8.23.0)(zod@3.25.76)))(ws@8.23.0)
+      '@langchain/textsplitters':
+        specifier: ^1.0.2
+        version: 1.0.2(@langchain/core@0.3.80(openai@4.104.0(ws@8.23.0)(zod@3.25.76)))
       cors:
         specifier: ^2.8.6
         version: 2.8.6
@@ -692,6 +695,12 @@ packages:
     engines: {node: '>=18'}
     peerDependencies:
       '@langchain/core': '>=0.2.21 <0.4.0'
+
+  '@langchain/textsplitters@1.0.2':
+    resolution: {integrity: sha512-UNCmlyFIRlRfVxqpmcRsp1jQrscnIVVqRKrrjFF2wHHq+VGTv+VDkGZLyEVUopJfHIdaiXfOKlSrROQui7VLFA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@langchain/core': ^1.0.0
 
   '@langchain/weaviate@0.2.3':
     resolution: {integrity: sha512-WqNGn1eSrI+ZigJd7kZjCj3fvHBYicKr054qts2nNJ+IyO5dWmY3oFTaVHFq1OLFVZJJxrFeDnxSEOC3JnfP0w==}
@@ -1901,6 +1910,11 @@ snapshots:
       - ws
 
   '@langchain/textsplitters@0.1.0(@langchain/core@0.3.80(openai@4.104.0(ws@8.23.0)(zod@3.25.76)))':
+    dependencies:
+      '@langchain/core': 0.3.80(openai@4.104.0(ws@8.23.0)(zod@3.25.76))
+      js-tiktoken: 1.0.21
+
+  '@langchain/textsplitters@1.0.2(@langchain/core@0.3.80(openai@4.104.0(ws@8.23.0)(zod@3.25.76)))':
     dependencies:
       '@langchain/core': 0.3.80(openai@4.104.0(ws@8.23.0)(zod@3.25.76))
       js-tiktoken: 1.0.21
